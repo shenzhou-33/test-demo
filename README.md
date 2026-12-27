@@ -1,6 +1,31 @@
 # test-demo
-这是我的第一个测试仓库，提交保存。
-1. 先熟悉网页：点开自己已有的仓库，看文件、提交记录
-2. 小练习：新建一个测试仓库，上传一个 HTML 文件
-3. 尝试 Copilot，直接问 “帮我写一个网页表格”“解释这段 Python 代码”
-4. 再学 Git 基础命令，配合 VS Code 本地开发，本地写完推送到 GitHub 保存。
+
+一个可在浏览器中运行的用户管理静态页面。
+
+## 功能
+
+- 查看用户列表
+- 按姓名或邮箱搜索
+- 按部门筛选
+- 按姓名、部门、邮箱排序
+- 新增和删除用户
+- 使用浏览器 localStorage 保存数据
+- 支持桌面端和移动端
+
+## 本地运行
+
+在仓库目录中启动任意静态服务器，例如：
+
+```bash
+python3 -m http.server 8000
+```
+
+然后访问 `http://localhost:8000`。
+
+## GitHub Pages
+
+将代码合并到 `main` 分支后，在仓库的 **Settings > Pages** 中选择：
+
+- Source：Deploy from a branch
+- Branch：`main`
+- Folder：`/ (root)`
