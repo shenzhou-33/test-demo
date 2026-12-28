@@ -1,0 +1,70 @@
+# Dependencies and package artifacts
+node_modules/
+vendor/
+
+# Build output
+dist/
+build/
+out/
+target/
+coverage/
+.coverage
+htmlcov/
+
+# Cache and generated files
+.cache/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.tox/
+.nox/
+
+# Logs
+logs/
+*.log
+*.log.*
+
+# Environment and local configuration
+.env
+.env.*
+!.env.example
+!.env.*.example
+.venv/
+venv/
+env/
+
+# Local secrets and certificates
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+.secrets/
+secrets.*
+*.local
+
+# Editor and operating system files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Shell and tool state
+.bashrc
+.gitconfig
+.profile
+.zshrc
+.pearrc
+.wget-hsts
+.config/
+.copilot/
+.copilotd/
+.dotnet/
+.npm/
+.oh-my-zsh/
+.pki/
