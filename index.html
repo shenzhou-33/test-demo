@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>用户管理</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="container">
+    <header class="page-header">
+      <div>
+        <p class="eyebrow">用户管理系统</p>
+        <h1>团队成员</h1>
+      </div>
+      <button class="primary-button" id="open-form" type="button">新增用户</button>
+    </header>
+
+    <section class="toolbar" aria-label="筛选用户">
+      <label class="search-field">
+        <span>搜索</span>
+        <input id="search" type="search" placeholder="姓名或邮箱">
+      </label>
+      <label class="department-field">
+        <span>部门</span>
+        <select id="department-filter">
+          <option value="">全部部门</option>
+        </select>
+      </label>
+      <p class="result-count"><strong id="result-count">0</strong> 位用户</p>
+    </section>
+
+    <section class="table-card">
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th><button class="sort-button" data-sort="name" type="button">姓名 <span>↕</span></button></th>
+              <th><button class="sort-button" data-sort="department" type="button">部门 <span>↕</span></button></th>
+              <th><button class="sort-button" data-sort="email" type="button">邮箱 <span>↕</span></button></th>
+              <th><span class="sr-only">操作</span></th>
+            </tr>
+          </thead>
+          <tbody id="user-table-body"></tbody>
+        </table>
+      </div>
+      <p class="empty-state" id="empty-state" hidden>没有找到匹配的用户。</p>
+    </section>
+  </main>
+
+  <dialog id="user-dialog">
+    <form id="user-form" method="dialog">
+      <div class="dialog-header">
+        <div>
+          <p class="eyebrow">新建用户</p>
+          <h2>添加团队成员</h2>
+        </div>
+        <button class="icon-button" id="close-form" type="button" aria-label="关闭">×</button>
+      </div>
+
+      <label>
+        姓名
+        <input id="name" name="name" required maxlength="30" autocomplete="name">
+      </label>
+      <label>
+        部门
+        <input id="department" name="department" required maxlength="30">
+      </label>
+      <label>
+        邮箱
+        <input id="email" name="email" type="email" required maxlength="100" autocomplete="email">
+      </label>
+
+      <p class="form-error" id="form-error" role="alert"></p>
+      <div class="dialog-actions">
+        <button class="secondary-button" id="cancel-form" type="button">取消</button>
+        <button class="primary-button" type="submit">保存用户</button>
+      </div>
+    </form>
+  </dialog>
+
+  <script src="script.js"></script>
+</body>
+</html>
